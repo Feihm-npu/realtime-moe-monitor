@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+header {
+    background: #35424a;
+    color: #ffffff;
+    padding: 10px 0;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+}
+
+.prompt-input {
+    margin: 20px 0;
+}
+
+.prompt-input input {
+    width: 80%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.prompt-input button {
+    padding: 10px 15px;
+    background: #35424a;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.prompt-input button:hover {
+    background: #45a049;
+}
+
+.token-expert-table, .expert-stats {
+    margin: 20px 0;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.token-expert-table th, .expert-stats th {
+    background: #35424a;
+    color: #ffffff;
+    padding: 10px;
+}
+
+.token-expert-table td, .expert-stats td {
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.token-expert-table tr:nth-child(even), .expert-stats tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+.token-expert-table tr:hover, .expert-stats tr:hover {
+    background: #ddd;
+}
+
+.live-stream {
+    margin: 20px 0;
+    padding: 10px;
+    background: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}

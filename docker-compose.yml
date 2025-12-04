@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.backend
+    ports:
+      - "5000:5000"
+    environment:
+      - ENV=development
+    volumes:
+      - ./backend:/app
+    networks:
+      - moe-network
+
+  frontend:
+    build:
+      context: ./frontend
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./frontend:/app
+    networks:
+      - moe-network
+    depends_on:
+      - backend
+
+networks:
+  moe-network:
+    driver: bridge

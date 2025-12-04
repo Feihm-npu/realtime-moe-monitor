@@ -1,0 +1,27 @@
+[tool]
+name = "realtime-moe-monitor"
+version = "0.1.0"
+description = "A real-time monitoring web application for a Mixture of Experts (MoE) model."
+authors = ["Your Name <your.email@example.com>"]
+license = "MIT"
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "torch",
+    "transformers",
+    "datasets",
+    "numpy",
+    "pydantic",
+    "python-dotenv"
+]
+
+[tool.poetry.dev-dependencies]
+pytest = "^6.2"
+black = "^21.0"
+isort = "^5.0"
